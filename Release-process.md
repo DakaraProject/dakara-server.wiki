@@ -32,6 +32,12 @@ git push
 
 ## Create the release
 
+Before creating the server bundle, make sure dependencies are up to date:
+
+```bash
+pip install -r requirements.txt
+```
+
 Call the script to create the archive:
 
 ```bash
