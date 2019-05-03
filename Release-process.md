@@ -7,10 +7,10 @@ If there are cosmetic modifications to perform on the changelog file, do it now.
 Call the bump version script:
 
 ```bash
-./bump_version.sh 0.0.0
+./bump_version.sh 0.0.0 0.1.0
 ```
 
-with the according version number (without 'v').
+with `0.0.0` the release version number and `0.1.0` the next version (without 'v').
 
 Push the version commit and its tag:
 
@@ -21,8 +21,14 @@ git push origin 0.0.0
 
 with the according version number.
 
-Move to the `master` branch and merge `develop` into it.
-The push.
+Move to the `master` branch and merge created tag into it.
+Then push.
+
+```bash
+git checkout master
+git merge 0.0.0
+git push
+```
 
 ## Create the release
 
