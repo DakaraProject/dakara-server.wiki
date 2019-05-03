@@ -26,6 +26,7 @@ Then push.
 
 ```bash
 git checkout master
+git pull
 git merge 0.0.0
 git push
 ```
