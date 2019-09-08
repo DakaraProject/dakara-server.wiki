@@ -10,7 +10,7 @@ Call the bump version script:
 ./bump_version.sh 0.0.0 0.1.0
 ```
 
-with `0.0.0` the release version number and `0.1.0` the next version (without 'v').
+with `0.0.0` the release version number and `0.1.0` the next version (without 'v', without '-dev').
 
 Push the version commit and its tag:
 
